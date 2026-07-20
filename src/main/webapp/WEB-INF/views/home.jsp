@@ -14,7 +14,7 @@
 </head>
 <body>
 
-    <!-- Header Navigation -->
+    <!-- Header Navigation bar -->
     <nav class="navbar-premium">
         <div class="logo-container">
             <div class="logo-text">PMC CIVIC PORTAL</div>
