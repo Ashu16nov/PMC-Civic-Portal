@@ -1,4 +1,4 @@
-# Online Complaint Management System (OCMS) - Java Spring Boot
+# Online Civic Portal - Online Complaint Management System (OCMS) Product - Java Spring Boot
 
 A high-performance, enterprise-grade MVC web application designed for civic grievance filing and resolution monitoring. This project is converted from a MERN stack to a robust Java Spring Boot, JPA/Hibernate, MySQL, Spring Security, and JSP/JSTL stack.
 
