@@ -3,7 +3,6 @@
 A high-performance, enterprise-grade MVC web application designed for civic grievance filing and resolution monitoring. This project is converted from a MERN stack to a robust Java Spring Boot, JPA/Hibernate, MySQL, Spring Security, and JSP/JSTL stack.
 
 ---
-
 ## Technical Stack
 - **Core Platform**: Java 17+
 - **Framework**: Spring Boot 3.1.5 (Spring MVC, Web, Security, JPA/Hibernate, Validation)
@@ -87,7 +86,6 @@ Online Complaint Management System/
 ```
 
 ---
-
 ## Installation & Setup Instructions
 
 ### 1. Database Setup (MySQL)
@@ -122,7 +120,6 @@ The server will initialize on port **`8080`**. Open your browser and navigate to
 [http://localhost:8080](http://localhost:8080)
 
 ---
-
 ## Default Access Credentials
 
 For test verification, use these credentials pre-loaded via the SQL seeding scripts:
