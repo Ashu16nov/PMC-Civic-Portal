@@ -4,6 +4,8 @@ A high-performance, enterprise-grade MVC web application designed for civic grie
 
 ---
 ## Technical Stack
+
+
 - **Core Platform**: Java 17+
 - **Framework**: Spring Boot 3.1.5 (Spring MVC, Web, Security, JPA/Hibernate, Validation)
 - **Database Engine**: MySQL 8.x
