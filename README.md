@@ -4,8 +4,6 @@ A high-performance, enterprise-grade MVC web application designed for civic grie
 
 ---
 ## Technical Stack
-
-
 - **Core Platform**: Java 17+
 - **Framework**: Spring Boot 3.1.5 (Spring MVC, Web, Security, JPA/Hibernate, Validation)
 - **Database Engine**: MySQL 8.x
@@ -121,7 +119,7 @@ mvn spring-boot:run
 The server will initialize on port **`8080`**. Open your browser and navigate to:
 [http://localhost:8080](http://localhost:8080)
 
----
+
 ## Default Access Credentials
 
 For test verification, use these credentials pre-loaded via the SQL seeding scripts:
