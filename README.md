@@ -3,6 +3,7 @@
 A high-performance, enterprise-grade MVC web application designed for civic grievance filing and resolution monitoring. This project is converted from a MERN stack to a robust Java Spring Boot, JPA/Hibernate, MySQL, Spring Security, and JSP/JSTL stack.
 
 ---
+
 ## Technical Stack
 - **Core Platform**: Java 17+
 - **Framework**: Spring Boot 3.1.5 (Spring MVC, Web, Security, JPA/Hibernate, Validation)
@@ -85,6 +86,7 @@ Online Complaint Management System/
 └── application.properties (Configuration reference)
 ```
 
+
 ---
 ## Installation & Setup Instructions
 
@@ -109,6 +111,7 @@ Open your command terminal at the root project directory `Online Complaint Manag
 ```bash
 mvn clean install
 ```
+
 This triggers compilation, dependency resolution, validation checks, and packages the application.
 
 ### 4. Running the Application
